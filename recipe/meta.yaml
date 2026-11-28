@@ -1,4 +1,4 @@
-{% set version = "2.6.1" %}
+{% set version = "2.7.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/gtsummary_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/gtsummary/gtsummary_{{ version }}.tar.gz
-  sha256: e21f03800270d820f58cfef610dabf996e56d93c39ec963b662546a52330745d
+  sha256: de5be0f5a1ded7a74509448b66251647bafab0329120b082bc77d75ec3895078
 
 build:
   number: 0
